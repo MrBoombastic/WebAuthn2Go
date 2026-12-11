@@ -2,7 +2,7 @@ module example_aaguid
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require github.com/MrBoombastic/WebAuthn2Go v0.8.1
 
