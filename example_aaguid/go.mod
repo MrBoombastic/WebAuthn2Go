@@ -4,7 +4,7 @@ go 1.26.0
 
 toolchain go1.27.5
 
-require github.com/MrBoombastic/WebAuthn2Go v0.8.1
+require github.com/MrBoombastic/WebAuthn2Go v0.8.2
 
 require github.com/google/uuid v1.6.0
 

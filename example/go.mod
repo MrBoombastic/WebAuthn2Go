@@ -5,7 +5,7 @@ go 1.26.0
 toolchain go1.27.5
 
 require (
-	github.com/MrBoombastic/WebAuthn2Go v0.8.1
+	github.com/MrBoombastic/WebAuthn2Go v0.8.2
 	github.com/gofiber/fiber/v3 v3.7.0
 	github.com/google/uuid v1.6.0
 	github.com/ncruces/go-sqlite3 v0.39.0
